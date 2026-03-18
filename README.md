@@ -1,16 +1,97 @@
-# React + Vite
+# React Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and scalable expense tracking application built using React. This project demonstrates how to manage financial transactions, calculate balances, and structure a React application using reusable components. It is designed as a step-by-step learning project that can later be extended into a full-stack application using a Spring Boot backend.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+* Add income and expense transactions
+* Delete transactions
+* Display transaction history
+* Calculate total balance
+* Separate income and expense totals
+* Responsive and clean user interface
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React (Vite)
+* JavaScript (ES6)
+* Tailwind CSS
+
+---
+
+## Concepts Covered
+
+* useState with arrays and objects
+* Controlled components for form handling
+* Rendering lists using map()
+* Updating state immutably
+* Array methods such as filter() and reduce()
+* Derived state for balance calculations
+* Component-based architecture
+* Props and lifting state up
+
+---
+
+## Project Structure
+
+```
+src/
+ ├── components/
+ │    ├── Balance.jsx
+ │    ├── TransactionList.jsx
+ │    ├── TransactionItem.jsx
+ │    └── AddTransactionForm.jsx
+ ├── App.jsx
+ ├── main.jsx
+```
+
+---
+
+## How It Works
+
+1. Users enter a description and amount.
+2. Each transaction is stored as an object with id, description, and amount.
+3. Transactions are added to an array in state.
+4. The application calculates:
+
+   * Total balance
+   * Total income
+   * Total expenses
+5. Users can delete transactions, which updates the state dynamically.
+
+---
+
+## Getting Started
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## Future Enhancements
+
+* Persist data using localStorage
+* Integrate with Spring Boot backend (REST API)
+* Add edit transaction functionality
+* Add categories and filters
+* Add charts for data visualization
+* Add authentication and user accounts
+
+---
+
+## Author
+
+* JAYAPRIYA R
